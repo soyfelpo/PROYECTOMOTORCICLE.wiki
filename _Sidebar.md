@@ -1,4 +1,4 @@
 Docs
 - [[Requerimientos]]
 - [[Casos de uso]]
-- [[diagramas de clases]]
+- [[diagrama de clase]]
