@@ -31,7 +31,7 @@ Sistema de control y registro para la administración eficiente de un parqueader
 
 ##  Tecnologías y Requisitos
 
-* **Lenguaje de Programación:** java (según la implementación).
+* **Lenguaje de Programación:** java.
 
 
 ---
