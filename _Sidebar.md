@@ -1,4 +1,4 @@
 Docs
 
 [Requerimientos](requerimientos)
-[Casos de uso](casos de uso)
+[Casos_de_uso](casos_de_uso)
