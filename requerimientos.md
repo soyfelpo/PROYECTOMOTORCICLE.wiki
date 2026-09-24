@@ -55,19 +55,18 @@ El usuario proporciona la información necesaria de su motocicleta y realiza el 
 | ---- | ------------------------ | -------------------------------------------------------------------------------------------- |
 | RF01 | Registrar motocicleta    | El sistema debe permitir registrar una motocicleta que ingresa al parqueadero.               |
 | RF02 | Registrar placa          | El sistema debe permitir registrar la placa de la motocicleta.                               |
-| RF03 | Registrar ingreso        | El sistema debe registrar la hora de ingreso de la motocicleta.                              |
-| RF04 | Asignar espacio          | El sistema debe asignar un espacio disponible a la motocicleta.                              |
-| RF05 | Consultar espacios       | El sistema debe permitir consultar los espacios disponibles y ocupados.                      |
-| RF06 | Registrar salida         | El sistema debe permitir registrar la salida de una motocicleta.                             |
-| RF07 | Calcular tiempo          | El sistema debe calcular el tiempo de permanencia de la motocicleta.                         |
-| RF08 | Calcular valor           | El sistema debe calcular el valor a pagar de acuerdo con el tiempo de permanencia.           |
-| RF09 | Registrar pago           | El sistema debe permitir registrar el pago realizado por el usuario.                         |
-| RF10 | Registrar método de pago | El sistema debe permitir seleccionar el método utilizado para realizar el pago.              |
-| RF11 | Consultar motocicleta    | El sistema debe permitir consultar la información de una motocicleta registrada.             |
-| RF12 | Consultar historial      | El sistema debe permitir consultar los registros de ingreso, salida y pago.                  |
-| RF13 | Validar capacidad        | El sistema debe impedir nuevos ingresos cuando los 23 espacios estén ocupados.               |
-| RF14 | Validar motocicleta      | El sistema debe verificar que la motocicleta que se registra tenga la información requerida. |
-| RF15 | Liberar espacio          | Al registrar la salida de una motocicleta, el sistema debe liberar el espacio ocupado.       |
+| RF03 | Asignar espacio          | El sistema debe asignar un espacio disponible a la motocicleta.                              |
+| RF04 | Consultar espacios       | El sistema debe permitir consultar los espacios disponibles y ocupados.                      |
+| RF05 | Registrar salida         | El sistema debe permitir registrar la salida de una motocicleta.                             |
+| RF06 | Calcular tiempo          | El sistema debe calcular el tiempo de permanencia de la motocicleta.                         |
+| RF07 | Calcular valor           | El sistema debe calcular el valor a pagar de acuerdo con el tiempo de permanencia.           |
+| RF08 | Registrar pago           | El sistema debe permitir registrar el pago realizado por el usuario.                         |
+| RF09 | Registrar método de pago | El sistema debe permitir seleccionar el método utilizado para realizar el pago.              |
+| RF10 | Consultar motocicleta    | El sistema debe permitir consultar la información de una motocicleta registrada.             |
+| RF11 | Consultar historial      | El sistema debe permitir consultar los registros de ingreso, salida y pago.                  |
+| RF12 | Validar capacidad        | El sistema debe impedir nuevos ingresos cuando los 23 espacios estén ocupados.               |
+| RF13 | Validar motocicleta      | El sistema debe verificar que la motocicleta que se registra tenga la información requerida. |
+| RF14 | Liberar espacio          | Al registrar la salida de una motocicleta, el sistema debe liberar el espacio ocupado.       |
 
 # 6. Requerimientos no funcionales
 
